@@ -194,6 +194,11 @@
     <string name="settings_language">语言</string>
     <string name="settings_language_description">应用默认使用系统语言，也可以另选一种。</string>
     <string name="language_system">跟随系统</string>
+    <string name="settings_theme">主题</string>
+    <string name="settings_theme_description">除非另行选择，应用随系统显示浅色或深色。</string>
+    <string name="theme_system">跟随系统</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_dark">深色</string>
     <string name="settings_log">日志</string>
     <string name="settings_log_description">检查、下载、克隆、合并和安装的记录，以及失败的操作。保留 30 天。</string>
     <string name="button_show_log">显示日志</string>

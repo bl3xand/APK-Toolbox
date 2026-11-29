@@ -2,6 +2,7 @@ package io.github.bl3xand.apkcloner
 
 import android.app.Application
 import io.github.bl3xand.apkcloner.log.AppLog
+import io.github.bl3xand.apkcloner.settings.AppTheme
 import io.github.bl3xand.apkcloner.sources.core.Tr
 import io.github.bl3xand.apkcloner.sources.telegram.Telegram
 import io.github.bl3xand.apkcloner.sources.telegram.TelegramClient
@@ -15,6 +16,8 @@ class App : Application() {
     override fun onCreate() {
         super.onCreate()
         AppLog.init(this)
+        // Before the first activity is made, so it does not open in one theme and switch to the other.
+        AppTheme.applyStored(this)
         TelegramClient.attach(this)
         Telegram.gateway = TelegramClient
         // A session ended from outside would otherwise only be noticed on the next add or check;

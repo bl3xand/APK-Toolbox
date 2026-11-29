@@ -94,6 +94,11 @@ class AppSettings(context: Context) {
         get() = prefs.getBoolean(SettingsKeys.MERGE_FORCE, false)
         set(value) = put(SettingsKeys.MERGE_FORCE, value)
 
+    /** Light, dark or as the system is; see [AppTheme]. */
+    var theme: AppTheme
+        get() = AppTheme.entries.firstOrNull { it.name == prefs.getString(SettingsKeys.THEME, null) } ?: AppTheme.SYSTEM
+        set(value) = put(SettingsKeys.THEME, value.name)
+
     val checkIntervalDays: Long get() = CHECK_INTERVAL_DAYS[checkInterval].toLong()
 
     /** Stores a setting; every change is put on record, so the log shows how the app was set up. */

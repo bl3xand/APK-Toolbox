@@ -193,6 +193,11 @@
     <string name="settings_language">Ngôn ngữ</string>
     <string name="settings_language_description">Ứng dụng dùng ngôn ngữ của hệ thống trừ khi được chỉ định khác.</string>
     <string name="language_system">Theo hệ thống</string>
+    <string name="settings_theme">Giao diện</string>
+    <string name="settings_theme_description">Ứng dụng sáng hoặc tối theo hệ thống, trừ khi bạn chọn khác.</string>
+    <string name="theme_system">Theo hệ thống</string>
+    <string name="theme_light">Sáng</string>
+    <string name="theme_dark">Tối</string>
     <string name="settings_log">Nhật ký</string>
     <string name="settings_log_description">Những gì đã kiểm tra, tải, sao chép, gộp và cài, và những gì thất bại. Giữ 30 ngày.</string>
     <string name="button_show_log">Xem nhật ký</string>

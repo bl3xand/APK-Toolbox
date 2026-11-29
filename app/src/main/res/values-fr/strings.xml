@@ -193,6 +193,11 @@
     <string name="settings_language">Langue</string>
     <string name="settings_language_description">L\'application parle la langue du système sauf si on lui en indique une autre.</string>
     <string name="language_system">Comme le système</string>
+    <string name="settings_theme">Thème</string>
+    <string name="settings_theme_description">L\'app est claire ou sombre comme le système, sauf choix contraire.</string>
+    <string name="theme_system">Comme le système</string>
+    <string name="theme_light">Clair</string>
+    <string name="theme_dark">Sombre</string>
     <string name="settings_log">Journal</string>
     <string name="settings_log_description">Ce qui a été vérifié, téléchargé, cloné, fusionné et installé, et ce qui a échoué. Conservé 30 jours.</string>
     <string name="button_show_log">Afficher le journal</string>

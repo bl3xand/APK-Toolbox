@@ -194,6 +194,11 @@
     <string name="settings_language">Язык</string>
     <string name="settings_language_description">Используется язык системы, если не выбран другой.</string>
     <string name="language_system">Как в системе</string>
+    <string name="settings_theme">Тема</string>
+    <string name="settings_theme_description">Приложение светлое или тёмное, как система, если не выбрано иное.</string>
+    <string name="theme_system">Как в системе</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
     <string name="settings_log">Журнал</string>
     <string name="settings_log_description">Записи о проверках, загрузках, клонировании, объединении и установке, включая ошибки. Хранятся 30 дней.</string>
     <string name="button_show_log">Показать журнал</string>

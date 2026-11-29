@@ -193,6 +193,11 @@
     <string name="settings_language">Мова</string>
     <string name="settings_language_description">Використовується мова системи, якщо не обрано іншу.</string>
     <string name="language_system">Як у системі</string>
+    <string name="settings_theme">Тема</string>
+    <string name="settings_theme_description">Застосунок світлий або темний, як система, якщо не вибрано інше.</string>
+    <string name="theme_system">Як у системі</string>
+    <string name="theme_light">Світла</string>
+    <string name="theme_dark">Темна</string>
     <string name="settings_log">Журнал</string>
     <string name="settings_log_description">Записи про перевірки, завантаження, клонування, об\'єднання та встановлення, включно з помилками. Зберігаються 30 днів.</string>
     <string name="button_show_log">Показати журнал</string>

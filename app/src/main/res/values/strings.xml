@@ -201,6 +201,11 @@
     <string name="settings_language">Language</string>
     <string name="settings_language_description">The app speaks the language of the system unless told another.</string>
     <string name="language_system">As in the system</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_description">The app is light or dark as the system is, unless told otherwise.</string>
+    <string name="theme_system">As in the system</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
     <string name="settings_log">Log</string>
     <string name="settings_log_description">What was checked, downloaded, cloned, merged and installed, and what failed. Kept for 30 days.</string>
     <string name="button_show_log">Show the log</string>
