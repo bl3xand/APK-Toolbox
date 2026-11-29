@@ -193,6 +193,11 @@
     <string name="settings_language">اللغة</string>
     <string name="settings_language_description">يتحدث التطبيق لغة النظام ما لم تختر له غيرها.</string>
     <string name="language_system">مثل النظام</string>
+    <string name="settings_theme">المظهر</string>
+    <string name="settings_theme_description">يكون التطبيق فاتحًا أو داكنًا مثل النظام ما لم يُختر غير ذلك.</string>
+    <string name="theme_system">كما في النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
     <string name="settings_log">السجل</string>
     <string name="settings_log_description">ما تم التحقق منه وتنزيله واستنساخه ودمجه وتثبيته، وما فشل. يُحفظ 30 يومًا.</string>
     <string name="button_show_log">عرض السجل</string>

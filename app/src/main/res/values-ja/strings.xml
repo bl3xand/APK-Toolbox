@@ -193,6 +193,11 @@
     <string name="settings_language">言語</string>
     <string name="settings_language_description">別の言語を指定しない限り、アプリはシステムの言語で動きます。</string>
     <string name="language_system">システムに合わせる</string>
+    <string name="settings_theme">テーマ</string>
+    <string name="settings_theme_description">別に選ばない限り、アプリはシステムに合わせてライトまたはダークになります。</string>
+    <string name="theme_system">システムと同じ</string>
+    <string name="theme_light">ライト</string>
+    <string name="theme_dark">ダーク</string>
     <string name="settings_log">ログ</string>
     <string name="settings_log_description">確認・ダウンロード・複製・結合・インストールしたことと、失敗したこと。30 日間保存されます。</string>
     <string name="button_show_log">ログを見る</string>

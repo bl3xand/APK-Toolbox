@@ -193,6 +193,11 @@
     <string name="settings_language">Bahasa</string>
     <string name="settings_language_description">Aplikasi berbahasa sistem kecuali diberitahu yang lain.</string>
     <string name="language_system">Sesuai sistem</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_description">Aplikasi terang atau gelap mengikuti sistem, kecuali dipilih lain.</string>
+    <string name="theme_system">Seperti sistem</string>
+    <string name="theme_light">Terang</string>
+    <string name="theme_dark">Gelap</string>
     <string name="settings_log">Log</string>
     <string name="settings_log_description">Apa yang diperiksa, diunduh, diklon, digabung dan dipasang, dan apa yang gagal. Disimpan 30 hari.</string>
     <string name="button_show_log">Lihat log</string>

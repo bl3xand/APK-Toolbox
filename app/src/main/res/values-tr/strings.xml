@@ -193,6 +193,11 @@
     <string name="settings_language">Dil</string>
     <string name="settings_language_description">Başka söylenmedikçe uygulama sistemin dilini konuşur.</string>
     <string name="language_system">Sistemdeki gibi</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_description">Uygulama, başka bir seçim yapılmadıkça sistem gibi açık ya da koyu olur.</string>
+    <string name="theme_system">Sistemdeki gibi</string>
+    <string name="theme_light">Açık</string>
+    <string name="theme_dark">Koyu</string>
     <string name="settings_log">Günlük</string>
     <string name="settings_log_description">Neler denetlendi, indirildi, klonlandı, birleştirildi ve kuruldu; neyi başarısız oldu. 30 gün tutulur.</string>
     <string name="button_show_log">Günlüğü göster</string>

@@ -30,6 +30,7 @@ import io.github.bl3xand.apkcloner.install.methods.Root
 import io.github.bl3xand.apkcloner.log.AppLog
 import io.github.bl3xand.apkcloner.settings.AppLanguage
 import io.github.bl3xand.apkcloner.settings.AppSettings
+import io.github.bl3xand.apkcloner.settings.AppTheme
 import io.github.bl3xand.apkcloner.settings.InstallMethod
 import io.github.bl3xand.apkcloner.shizuku.ShizukuBridge
 import io.github.bl3xand.apkcloner.shizuku.ShizukuState
@@ -194,6 +195,9 @@ class SettingsSheet : BottomSheetDialogFragment() {
         val language = AppLanguage.current()
         binding.buttonLanguage.text = if (language == AppLanguage.SYSTEM) getString(R.string.language_system) else language.ownName
         binding.buttonLanguage.setOnClickListener { pickLanguage(language) }
+        val theme = settings.theme
+        binding.buttonTheme.text = getString(theme.title)
+        binding.buttonTheme.setOnClickListener { pickTheme(theme) }
         binding.buttonShowLog.setOnClickListener {
             requireContext().showLogSheet(viewLifecycleOwner) { fileName ->
                 saveLogFile.launch(fileName)
@@ -335,6 +339,21 @@ class SettingsSheet : BottomSheetDialogFragment() {
             val chosen = SourcesDialogs(requireContext()).pickFromList(getString(R.string.settings_language), items, filterable = false)
                 ?.firstOrNull() ?: return@launch
             if (chosen != current.name) AppLanguage.valueOf(chosen).apply()
+        }
+    }
+
+    private fun pickTheme(current: AppTheme) {
+        viewLifecycleOwner.lifecycleScope.launch {
+            val items = AppTheme.entries.map {
+                PickItem(it.name, getString(it.title), "", badge = null, current = it == current)
+            }
+            val chosen = SourcesDialogs(requireContext()).pickFromList(getString(R.string.settings_theme), items, filterable = false)
+                ?.firstOrNull() ?: return@launch
+            if (chosen != current.name) {
+                val theme = AppTheme.valueOf(chosen)
+                settings.theme = theme
+                theme.apply()
+            }
         }
     }
 

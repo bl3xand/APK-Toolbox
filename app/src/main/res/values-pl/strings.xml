@@ -193,6 +193,11 @@
     <string name="settings_language">Język</string>
     <string name="settings_language_description">Aplikacja mówi językiem systemu, chyba że wskażesz inny.</string>
     <string name="language_system">Jak w systemie</string>
+    <string name="settings_theme">Motyw</string>
+    <string name="settings_theme_description">Aplikacja jest jasna lub ciemna jak system, chyba że wybierzesz inaczej.</string>
+    <string name="theme_system">Jak w systemie</string>
+    <string name="theme_light">Jasny</string>
+    <string name="theme_dark">Ciemny</string>
     <string name="settings_log">Dziennik</string>
     <string name="settings_log_description">Co sprawdzono, pobrano, sklonowano, scalono i zainstalowano, i co się nie udało. Przechowywane 30 dni.</string>
     <string name="button_show_log">Pokaż dziennik</string>
